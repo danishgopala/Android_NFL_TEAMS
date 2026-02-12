@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NFLTeams</string>
+    <string name="teamID">1</string>
+    <string name="teamName">Colts</string>
+    <string name="logoFile">Details</string>
+    <string name="division">AFC South</string>
+    <string name="stadium">Lucas Oil</string>
+</resources>
